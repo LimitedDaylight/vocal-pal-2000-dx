@@ -6,7 +6,13 @@ It also comes with a **Code Tour**: a slide-style tour where the game reads its 
 
 ## Download and play (Windows)
 
-Download `VocalPal2000DX.exe` from the Releases page and double-click it. It's one file with everything built in, so you don't need Python. It takes a few seconds to open the first time.
+**[Download for Windows](https://github.com/LimitedDaylight/vocal-pal-2000-dx/releases/latest)**
+
+1. On the Releases page, download `VocalPal2000DX_windows.zip`.
+2. Unzip it.
+3. Double-click `VocalPal2000DX.exe`.
+
+It's one file with everything built in, so you don't need Python. It takes a few seconds to open the first time.
 
 Windows may show a "Windows protected your PC" warning because the exe isn't code-signed. Click **More info**, then **Run anyway**.
 
